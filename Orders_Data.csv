@@ -1,0 +1,9 @@
+order_id,order_date,status,qty_ordered,total
+1001,2025-01-05,Delivered,2,480.0
+1002,2025-01-06,Cancelled,1,150.0
+1003,           ,Delivered,4,285.0
+1004,2025-01-07,Delivered,1,949.0
+1005,2025-01-08,Returned,2,360.0
+1006,2025-01-09,Delivered,abc,250.0
+1007,2025-01-09,Delivered,2,228.0
+1008,2025-01-10,Delivered,1,
